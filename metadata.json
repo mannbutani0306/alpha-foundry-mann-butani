@@ -1,0 +1,6 @@
+{
+  "name": "Alpha Foundry",
+  "description": "Cross-Sectional Stock-Ranking & Propensity Engine for Indian Mutual Funds. Designed to simulate buy-side workflows including factor neutralisation, conformal prediction, information coefficient analysis, and agentic workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
